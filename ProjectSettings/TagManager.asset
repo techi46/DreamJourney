@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Hazard
+  - Checkpoint
+  - MemoryFragment
+  - LevelExit
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Tilemap
+  - Water
+  - UI
+  - Background
+  - Ground
+  - Player
+  - Hazard
+  - Mechanism
+  - Interactable
+  - Pickup
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 1789456123
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Tree
+    uniqueID: 530495567
+    locked: 0
+  - name: Player
+    uniqueID: 1929441473
+    locked: 0
+  - name: Foreground
+    uniqueID: 1789456124
+    locked: 0
+  - name: UI
+    uniqueID: 1789456125
+    locked: 0
